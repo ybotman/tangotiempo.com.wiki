@@ -12,40 +12,35 @@ Each environment has its own set of variables, which are mapped to stable variab
 
 #### Development
 
-| Environment-Specific Variable           | Stable Variable Name                   | Description                           | Method   |
-|-----------------------------------------|----------------------------------------|---------------------------------------|----------|
-| `DEV_API_BASE_URL`                      | `NEXT_PUBLIC_API_BASE_URL`             | API base URL for development          | DOTENV   |
-| `DEV_CLOUDINARY_CLOUD_NAME`             | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | Cloudinary cloud name for development | DOTENV   |
-| `DEV_TangoTiempoBE_URL`                 | `NEXT_PUBLIC_TangoTiempoBE_URL`        | Backend URL for TangoTiempo (dev)     | DOTENV   |
+| Variable                               | Environment-Specific Variable           | Method   |
+|----------------------------------------|-----------------------------------------|----------|
+| `NEXT_PUBLIC_API_BASE_URL`             | `DEV_API_BASE_URL`                      | DOTENV   |
+| `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | `DEV_CLOUDINARY_CLOUD_NAME`             | DOTENV   |
+| `NEXT_PUBLIC_TangoTiempoBE_URL`        | `DEV_TangoTiempoBE_URL`                 | DOTENV   |
 
 #### Test
 
-| Environment-Specific Variable           | Stable Variable Name                   | Description                           | Method   |
-|-----------------------------------------|----------------------------------------|---------------------------------------|----------|
-| `TEST_API_BASE_URL`                     | `NEXT_PUBLIC_API_BASE_URL`             | API base URL for testing              | SECRETS  |
-| `TEST_CLOUDINARY_CLOUD_NAME`            | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | Cloudinary cloud name for testing     | SECRETS  |
-| `TEST_TangoTiempoBE_URL`                | `NEXT_PUBLIC_TangoTiempoBE_URL`        | Backend URL for TangoTiempo (test)    | SECRETS  |
+| Variable                               | Environment-Specific Variable           | Method   |
+|----------------------------------------|-----------------------------------------|----------|
+| `NEXT_PUBLIC_API_BASE_URL`             | `TEST_API_BASE_URL`                     | YAML & SECRETS  |
+| `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | `TEST_CLOUDINARY_CLOUD_NAME`            | YAML & SECRETS  |
+| `NEXT_PUBLIC_TangoTiempoBE_URL`        | `TEST_TangoTiempoBE_URL`                | YAML & SECRETS  |
 
 #### Integration
 
-| Environment-Specific Variable           | Stable Variable Name                   | Description                           | Method   |
-|-----------------------------------------|----------------------------------------|---------------------------------------|----------|
-| `INT_API_BASE_URL`                      | `NEXT_PUBLIC_API_BASE_URL`             | API base URL for integration          | SECRETS  |
-| `INT_CLOUDINARY_CLOUD_NAME`             | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | Cloudinary cloud name for integration | SECRETS  |
-| `INT_TangoTiempoBE_URL`                 | `NEXT_PUBLIC_TangoTiempoBE_URL`        | Backend URL for TangoTiempo (int)     | SECRETS  |
+| Variable                               | Environment-Specific Variable           | Method   |
+|----------------------------------------|-----------------------------------------|----------|
+| `NEXT_PUBLIC_API_BASE_URL`             | `INTEGRATION_API_BASE_URL`              | YAML & SECRETS  |
+| `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | `INTEGRATION_CLOUDINARY_CLOUD_NAME`     | YAML & SECRETS  |
+| `NEXT_PUBLIC_TangoTiempoBE_URL`        | `INTEGRATION_TangoTiempoBE_URL`         | YAML & SECRETS  |
 
 #### Production
 
-| Environment-Specific Variable           | Stable Variable Name                   | Description                           | Method   |
-|-----------------------------------------|----------------------------------------|---------------------------------------|----------|
-| `PROD_API_BASE_URL`                     | `NEXT_PUBLIC_API_BASE_URL`             | API base URL for production           | SECRETS  |
-| `PROD_CLOUDINARY_CLOUD_NAME`            | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | Cloudinary cloud name for production  | SECRETS  |
-| `PROD_TangoTiempoBE_URL`                | `NEXT_PUBLIC_TangoTiempoBE_URL`        | Backend URL for TangoTiempo (prod)    | SECRETS  |
-
-## How It Works
-
-- **Development**: Environment variables are loaded from `.env` files using `DOTENV`.
-- **Test, Integration, and Production**: Environment variables are securely managed thro
+| Variable                               | Environment-Specific Variable           | Method   |
+|----------------------------------------|-----------------------------------------|----------|
+| `NEXT_PUBLIC_API_BASE_URL`             | `PROD_API_BASE_URL`                     | YAML & SECRETS  |
+| `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`    | `PROD_CLOUDINARY_CLOUD_NAME`            | YAML & SECRETS  |
+| `NEXT_PUBLIC_TangoTiempoBE_URL`        | `PROD_TangoTiempoBE_URL`                | YAML & SECRETS  |
 
 # Environment Variable Matrix
 
