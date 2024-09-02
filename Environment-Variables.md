@@ -3,6 +3,7 @@
 | **Category**   | **DEVELOPMENT**                                     |
 |----------------|---------------------------------------------|
 | **Database**   | Method: `DOTENV` <br> Variable: ` ` <br> Value: ` ` |
+| **API**   | Method: `DOTENV` <br> Variable: `NEXT_PUBLIC_API_BASE_URL` <br> Value: ` ` |
 | **FrontEnd**   | Method: `DOTENV` <br> Variable: ` ` <br> Value: `http://localhost:3000` |
 | **BackEnd**    | Method: `DOTENV` <br> Variable: ` ` <br> Value: `http://localhost:3001 ` |
 | **FireBase**   | Method: `DOTENV` <br> Variable: ` ` <br> Value: ` ` |
